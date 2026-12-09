@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: deepsafe-detector
+    runtime: docker
+    plan: free
+    envVars:
+      - key: PORT
+        value: 5000
+      - key: API_KEY
+        sync: false # Render will prompt you to enter your Reality Defender API Key during setup

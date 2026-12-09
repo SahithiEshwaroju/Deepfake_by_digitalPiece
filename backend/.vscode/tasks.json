@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Install backend deps (backend root)",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"install"
+			]
+		}
+	]
+}

@@ -1,0 +1,23 @@
+# Dependency directories
+node_modules/
+backend/node_modules/
+
+# Local tools/binaries (specifically large ffmpeg executables)
+backend/tools/
+
+# Environment variables (contains sensitive API keys)
+.env
+backend/.env
+
+# Local uploads and temporary files
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# System/OS files
+.DS_Store
+Thumbs.db
+
+# Large archive files
+*.zip
+*.rar
+*.tar.gz
